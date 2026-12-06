@@ -522,12 +522,17 @@ footer {
    9. PROJECTS
    ===================================================== */
 
+
 .projects-grid {
   display: grid;
-  gap: 26px;
+  gap: 16px;
 }
 
 .project {
+    position: relative;
+  left: 0;
+      max-width: 800px;
+ 
   display: grid;
   grid-template-columns: 1fr 1.1fr;
   border-radius: 20px;
@@ -535,6 +540,8 @@ footer {
   background: var(--card);
   border: 1px solid var(--line);
   transition: border-color 0.25s ease;
+
+
 }
 
 .project:hover {
@@ -550,17 +557,18 @@ footer {
 .project-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+    object-fit: cover;
+  object-position: top;
 }
 
 .project-body {
-  padding: 28px;
+  padding: 18px;
 }
 
 .project-body h3 {
   font-family: var(--font-head);
-  font-size: 23px;
-  margin-bottom: 10px;
+  font-size: 19px;
+  margin-bottom: 6px;
 }
 
 .project-body p {
